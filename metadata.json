@@ -1,0 +1,6 @@
+{
+  "name": "Direct!",
+  "description": "A responsive, modern directory web application for job seekers to find, research, and contact companies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
